@@ -1,0 +1,33 @@
+{% extends "layout.html" %}
+
+{% block title %}Home - My Portfolio{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <h1>Hello, I'm Domingo</h1>
+  <p class="lead">A software developer passionate in business operations</p>
+</section>
+
+<section class="container">
+  <h2 class="mb-4">Projects</h2>
+  <div class="row">
+    <div class="col-md-4 project-card">
+      <div class="card">
+        <img src="https://ik.imagekit.io/mon8rxoqi/Buxxel.png?updatedAt=1760710306096" class="card-img-top" alt="Buxxel Project Screenshot">
+        <div class="card-body">
+          <h5 class="card-title">Buxxel – E-commerce</h5>
+          <p class="card-text">Buxxel is a Namibia-based e-commerce platform offering a range of local products and services.</p>
+          <a href="https://buxxel.pythonanywhere.com" class="btn btn-primary" target="_blank">Visit Site</a>
+        </div>
+      </div>
+    </div>
+    <!-- Add more projects as needed -->
+  </div>
+</section>
+
+<section class="container mt-5">
+  <h2>Contact</h2>
+  <p>Email: <a href="mailto:fdomingos116@gmail.com">fdomingos116@gmail.com</a></p>
+  <p>GitHub: <a href="https://github.com/yourusername">yourusername</a></p>
+</section>
+{% endblock %}
